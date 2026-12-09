@@ -1,20 +1,20 @@
 {
-  "name": "sphinx_book_theme",
-  "package": "sphinx-book-theme",
-  "version": "1.0.0",
-  "title": "مكتبة sphinx_book_theme — مكتبة sphinx_book_theme للغة APL للغة APL",
-  "description": "مكتبة sphinx_book_theme للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_book_theme.",
-  "entry": "sphinx_book_theme_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sphinx-book-theme"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sphinx_book_theme"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_book_theme"
+ "name": "sphinx_book_theme",
+ "package": "sphinx-book-theme",
+ "version": "1.0.0",
+ "title": "مكتبة sphinx_book_theme للغة APL",
+ "description": "مكتبة sphinx_book_theme للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_book_theme.",
+ "entry": "sphinx_book_theme_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sphinx-book-theme"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sphinx_book_theme"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_book_theme"
 }
